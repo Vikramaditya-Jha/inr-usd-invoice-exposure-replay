@@ -51,9 +51,9 @@ diff=round(abs(first_date_price - second_date_price),2)
 surplus1=budget-first_date_price
 surplus2=budget-second_date_price
 if(first_date_price>second_date_price):
-	best_date=first_date
-elif(first_date_price<second_date_price):
 	best_date=second_date
+elif(first_date_price<second_date_price):
+	best_date=first_date
 else:
 	best_date="Both date have same cost"
 
